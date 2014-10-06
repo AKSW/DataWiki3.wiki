@@ -1,3 +1,11 @@
-Welcome to the DataWiki3 wiki!
-
 Everybody is invited to edit this page and add new thoughts, requirements and architectural ideas.
+
+# Agenda
+
+# Open Issues
+
+  * Define Class of Applications we want to tackle
+  * Identify Core Components, which every (approx. 80%) Semantic Application needs
+  * Define some Core API functionality (SPARQL, Linked Data, …)
+
+  * Find out, which lessons we have learned from OntoWiki
