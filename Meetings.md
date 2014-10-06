@@ -11,15 +11,25 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 ## Open Topics
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
 * Andreas Nareike: Application Profiles DCMI Group Report (July)
+* Jassa Core Discussion?
 
 ## Upcoming Events
 
 all times including discussion!
 
-### Mon, 11 August, 11:00
-* Jassa Core Discussion?
+### Mon, 8 and 9 October, 11:00
+* Creating a Big Picture in Dessau
+
+### Mon, 13 October, 11:00
+* Clemens: Presenting [Shape Expressions](http://www.w3.org/Submission/2014/SUBM-shex-primer-20140602/) and Comparison to [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/)
 
 ## Past Events
+
+### Mon, 6 October, 11:00
+* First discussion about general requirements for the new DataWiki Core
+
+### Mon, 11 August, 11:00
+???
 
 ### Mon, 4 August, 11:00
 * Andy Wermke: [harp.js](http://harpjs.com/) (Short Tool talk, 15 min)
