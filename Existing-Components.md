@@ -1,1 +1,1 @@
-* Edgard suggested that integration of Virtuoso Spongers might be worthwhile
+* Edgard suggested that integration of [Virtuoso Sponger](http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtSponger) might be worthwhile
