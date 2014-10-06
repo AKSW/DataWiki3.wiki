@@ -1,0 +1,1 @@
+* Edgard suggested that integration of Virtuoso Spongers might be worthwhile
