@@ -10,4 +10,4 @@ Everybody is invited to edit this page and add new thoughts, requirements and ar
   * Identify Core Components, which every (approx. 80%) Semantic Application needs
   * Define some Core API functionality (SPARQL, Linked Data, …)
 
-  * Find out, which lessons we have learned from OntoWiki
+  * Find out, which lessons have we learned from OntoWiki
