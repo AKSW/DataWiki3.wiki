@@ -18,7 +18,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
-### Mon, 8 and 9 October, 11:00
+### Mon, 8 October, 16:00
 * Creating a Big Picture in Dessau
 
 ### Mon, 13 October, 11:00
