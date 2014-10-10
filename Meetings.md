@@ -21,6 +21,8 @@ all times including discussion!
 
 ### Mon, 13 October, 11:00
 * Clemens: Presenting [Shape Expressions](http://www.w3.org/Submission/2014/SUBM-shex-primer-20140602/) and Comparison to [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/)
+   * http://de.slideshare.net/jelabra/semantics-2014
+   * http://de.slideshare.net/jelabra/linked-dataquality-2014
 
 ## Past Events
 
