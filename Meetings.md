@@ -13,13 +13,11 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Andreas Nareike: Application Profiles DCMI Group Report (July)
 * Jassa Core Discussion?
 * Comparison of ALL :-P TripleStores
+* Creating a Big Picture
 
 ## Upcoming Events
 
 all times including discussion!
-
-### Mon, 8 October, 16:00–17:30
-* Creating a Big Picture in Dessau
 
 ### Mon, 13 October, 11:00
 * Clemens: Presenting [Shape Expressions](http://www.w3.org/Submission/2014/SUBM-shex-primer-20140602/) and Comparison to [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/)
