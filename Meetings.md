@@ -12,19 +12,26 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
 * Andreas Nareike: Application Profiles DCMI Group Report (July)
 * Jassa Core Discussion?
-* Comparison of ALL :-P TripleStores
 * Creating a Big Picture
+
+### maybe relevant related work
+* Linked Data Platform (LDP) introduction ([primer](http://www.w3.org/TR/ldp-primer/))
+* [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/)
+* Comparison of ALL :-P TripleStores
 
 ## Upcoming Events
 
 all times including discussion!
 
-### Mon, 13 October, 11:00
-* Clemens: Presenting [Shape Expressions](http://www.w3.org/Submission/2014/SUBM-shex-primer-20140602/) and Comparison to [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/)
-   * http://de.slideshare.net/jelabra/semantics-2014
-   * http://de.slideshare.net/jelabra/linked-dataquality-2014
+### Mon, 27 October, 11:00
+* Who will present what?
 
 ## Past Events
+
+### Mon, 13 October, 11:00
+* Clemens: Presenting [Shape Expressions](http://www.w3.org/Submission/2014/SUBM-shex-primer-20140602/)
+   * http://de.slideshare.net/jelabra/semantics-2014
+   * see also: http://de.slideshare.net/jelabra/linked-dataquality-2014
 
 ### Mon, 6 October, 11:00
 * First discussion about general requirements for the new DataWiki Core
