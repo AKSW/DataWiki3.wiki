@@ -23,10 +23,14 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
-### Mon, 3 November, 11:00
-* Andreas Nareike: LDP Primer and Apache Marmota presentation
+### Mon, 10 November, 11:00
+* Andreas and Natanael: Birds Eye View for Overall Architecture and Componenten Interaction
 
 ## Past Events
+
+### Mon, 3 November, 11:00
+* Andreas Nareike: LDP Primer and Apache Marmotta presentation
+    * @andreas todo links for slides
 
 ### Mon, 27 October, 11:00
 * Kay Girmann: Presenting Status of OptiGeo
