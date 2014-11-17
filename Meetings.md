@@ -23,10 +23,13 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
-### Mon, 10 November, 11:00
-* Andreas and Natanael: Birds Eye View for Overall Architecture and Componenten Interaction
+### Mon, 17 November, 11:00
+* …
 
 ## Past Events
+
+### Mon, 10 November, 11:00
+* Andreas and Natanael: Birds Eye View for Overall Architecture and Componenten Interaction
 
 ### Mon, 3 November, 11:00
 * Andreas Nareike: LDP Primer and Apache Marmotta presentation
