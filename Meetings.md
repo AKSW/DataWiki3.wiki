@@ -23,10 +23,13 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
-### Mon, 17 November, 11:00
-* Lars Eidam: state of work
+### Mon, 24 November, 11:00
+* Clemens: Proposal of Master topic including motivation
 
 ## Past Events
+
+### Mon, 17 November, 11:00
+* Lars Eidam: state of work with overview of form approaches
 
 ### Mon, 10 November, 11:00
 * Andreas and Natanael: Birds Eye View for Overall Architecture and Componenten Interaction
