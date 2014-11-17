@@ -24,7 +24,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 all times including discussion!
 
 ### Mon, 17 November, 11:00
-* …
+* Lars Eidam: state of work
 
 ## Past Events
 
