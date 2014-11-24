@@ -29,7 +29,7 @@ all times including discussion!
 
 ### Mon, 8 December, 11:00
 * Andreas and Natanael: Overview and definition of Application Profiles
-* Lukas: Bachelor's status report
+* Lukas: Bachelor's status report ([gsb](https://github.com/leipert/gsb), [demo](http://leipert.github.io/sqt/))
 
 ### Mon, 1 December, 11:00
 * Clemens: proposal of master's thesis topics including motivation
