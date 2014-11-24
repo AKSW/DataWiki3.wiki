@@ -41,8 +41,11 @@ all times including discussion!
 
 ### Mon, 3 November, 11:00
 * Andreas Nareike: LDP Primer and Apache Marmotta presentation
+    * Concise slides for both LDP and Marmotta: [Introduction to LDP in Apache Marmotta](http://www.slideshare.net/Wikier/introduction-to-ldp-in-apache-marmotta)
+    * Greater context and some historical information:  "Getting Started with the Linked Data Platform" (Arnaud Le Hors)
+      * [Slides](http://www.slideshare.net/Dataversity/2014-ldp-webinar-20140806)
+      * [Presentation](https://www.youtube.com/watch?v=YxkFS8r3OUE) (~60 mins)
     * Linked Data Platform (LDP) introduction ([primer](http://www.w3.org/TR/ldp-primer/))
-    * @andreas todo links for slides
 
 ### Mon, 27 October, 11:00
 * Kay Girmann: Presenting Status of OptiGeo
