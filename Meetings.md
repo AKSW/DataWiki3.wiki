@@ -23,6 +23,12 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
+### Mon, 8 December, 11:00
+* Andreas & Natanael: Overview and definition of Application Profiles
+
+### Mon, 1 December, 11:00
+* ???
+
 ### Mon, 24 November, 11:00
 * Clemens: Proposal of Master topic including motivation
 
