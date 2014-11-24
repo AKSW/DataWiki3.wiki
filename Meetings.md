@@ -11,12 +11,11 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 ## Open Topics
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
-* Andreas Nareike: Application Profiles DCMI Group Report
-* Jassa Core Discussion?
+* Andreas Nareike und Natanael Arndt: Application Profiles DCMI Group Report
 * General architectural patterns, maybe related to specific properties of Semantic Web Applications
+* Jassa Core Discussion?
 
 ### maybe relevant related work
-* Linked Data Platform (LDP) introduction ([primer](http://www.w3.org/TR/ldp-primer/))
 * Comparison of ALL :-P TripleStores
 
 ## Upcoming Events
@@ -42,6 +41,7 @@ all times including discussion!
 
 ### Mon, 3 November, 11:00
 * Andreas Nareike: LDP Primer and Apache Marmotta presentation
+    * Linked Data Platform (LDP) introduction ([primer](http://www.w3.org/TR/ldp-primer/))
     * @andreas todo links for slides
 
 ### Mon, 27 October, 11:00
