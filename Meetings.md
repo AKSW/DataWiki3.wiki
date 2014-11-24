@@ -26,12 +26,13 @@ all times including discussion!
 * Andreas and Natanael: Overview and definition of Application Profiles
 
 ### Mon, 1 December, 11:00
-* ???
-
-### Mon, 24 November, 11:00
-* Clemens: Proposal of Master topic including motivation
+* Clemens: proposal of master's thesis topics including motivation
 
 ## Past Events
+
+### Mon, 24 November, 11:00
+* Architectural discussion with regard to clemens' master's thesis
+* Schedule for the initiative and meetings
 
 ### Mon, 17 November, 11:00
 * Lars Eidam: state of work with overview of form approaches
