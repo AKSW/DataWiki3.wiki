@@ -11,9 +11,9 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 ## Open Topics
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
-* Andreas Nareike: Application Profiles DCMI Group Report (July)
+* Andreas Nareike: Application Profiles DCMI Group Report
 * Jassa Core Discussion?
-* Creating a Big Picture
+* General architectural patterns, maybe related to specific properties of Semantic Web Applications
 
 ### maybe relevant related work
 * Linked Data Platform (LDP) introduction ([primer](http://www.w3.org/TR/ldp-primer/))
@@ -24,7 +24,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 all times including discussion!
 
 ### Mon, 8 December, 11:00
-* Andreas & Natanael: Overview and definition of Application Profiles
+* Andreas and Natanael: Overview and definition of Application Profiles
 
 ### Mon, 1 December, 11:00
 * ???
@@ -38,7 +38,7 @@ all times including discussion!
 * Lars Eidam: state of work with overview of form approaches
 
 ### Mon, 10 November, 11:00
-* Andreas and Natanael: Birds Eye View for Overall Architecture and Componenten Interaction
+* Andreas and Natanael: Birds Eye View for Overall Architecture and Componenten Interaction (Creating a Big Picture)
 
 ### Mon, 3 November, 11:00
 * Andreas Nareike: LDP Primer and Apache Marmotta presentation
