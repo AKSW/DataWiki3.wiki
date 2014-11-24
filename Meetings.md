@@ -6,7 +6,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 * Wiki page: https://github.com/AKSW/DataWiki3/wiki
 * Calendar: https://www.google.com/calendar/ical/fhrk5m21hjiub3s21mtcajmb8o%40group.calendar.google.com/public/basic.ics
-* Mailinglist: do we need one?
+* Mailinglist: http://lists.informatik.uni-leipzig.de/mailman/listinfo/dw3i
 
 ## Open Topics
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
