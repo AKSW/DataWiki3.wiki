@@ -31,10 +31,11 @@ all times including discussion!
 * Andreas and Natanael: Overview and definition of Application Profiles
 * Lukas: Bachelor's status report ([gsb](https://github.com/leipert/gsb), [demo](https://leipert.github.io/gsb/))
 
+## Past Events
+
 ### Mon, 1 December, 11:00
 * Clemens: proposal of master's thesis topics including motivation
-
-## Past Events
+* Claus: Presentation of a form based RDF editing/curration approach
 
 ### Mon, 24 November, 11:00
 * Architectural discussion with regard to clemens' master's thesis
