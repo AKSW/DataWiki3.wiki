@@ -23,15 +23,22 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 all times including discussion!
 
 
+### Mon, 5 January 2015, 11:00
+* ???
+
+### Mon, 22 December, 11:00
+* ???
+
 ### Mon, 15 December, 11:00
 * Lars: Master's status report
 * Claus: Status of Jassa and Jena SPARQL API
+* Lukas: Requirements for Graphical SPARQL Builder and Usecases
+
+## Past Events
 
 ### Mon, 8 December, 11:00
 * Andreas and Natanael: Overview and definition of Application Profiles
 * Lukas: Bachelor's status report ([gsb](https://github.com/leipert/gsb), [demo](https://leipert.github.io/gsb/))
-
-## Past Events
 
 ### Mon, 1 December, 11:00
 * Clemens: proposal of master's thesis topics including motivation
