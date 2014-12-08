@@ -31,8 +31,8 @@ all times including discussion!
 * and …
 
 ### Mon, 15 December, 11:00
-* Lars: Master's status report
-* Lukas: Requirements for Graphical SPARQL Builder and Usecases
+* Lukas: Requirements for Graphical SPARQL Builder and Usecases (30 minutes incl. questions and remarks)
+* Lars: Master's status report (30 minutes incl. questions and remarks)
 * maybe some Form Paper issues
 
 ## Past Events
