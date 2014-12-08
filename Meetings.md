@@ -24,15 +24,16 @@ all times including discussion!
 
 
 ### Mon, 5 January 2015, 11:00
-* ???
+* Claus: Status of Jassa and Jena SPARQL API
 
 ### Mon, 22 December, 11:00
-* ???
+* Plätzchen and Tee
+* and …
 
 ### Mon, 15 December, 11:00
 * Lars: Master's status report
-* Claus: Status of Jassa and Jena SPARQL API
 * Lukas: Requirements for Graphical SPARQL Builder and Usecases
+* maybe some Form Paper issues
 
 ## Past Events
 
