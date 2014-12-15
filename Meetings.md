@@ -14,6 +14,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Andreas Nareike und Natanael Arndt: Application Profiles DCMI Group Report
 * General architectural patterns, maybe related to specific properties of Semantic Web Applications
 * Jassa Core Discussion?
+* Lukas: Requirements for Graphical SPARQL Builder and Usecases (30 minutes incl. questions and remarks) (Was 15 December)
 
 ### maybe relevant related work
 * Comparison of ALL :-P TripleStores
@@ -30,12 +31,11 @@ all times including discussion!
 * Plätzchen and Tee
 * and …
 
+## Past Events
+
 ### Mon, 15 December, 11:00
-* Lukas: Requirements for Graphical SPARQL Builder and Usecases (30 minutes incl. questions and remarks)
 * Lars: Master's status report (30 minutes incl. questions and remarks)
 * maybe some Form Paper issues
-
-## Past Events
 
 ### Mon, 8 December, 11:00
 * Andreas and Natanael: Overview and definition of Application Profiles
