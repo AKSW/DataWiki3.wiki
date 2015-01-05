@@ -2,7 +2,7 @@ Everybody is invited to edit this page and add new thoughts, requirements and ar
 
 # Agenda
 
-  * [Past and future meetings can be found on here](https://github.com/AKSW/DataWiki3/wiki/Meetings).
+  * [Past and future meetings can be found here](https://github.com/AKSW/DataWiki3/wiki/Meetings).
 
 # Open Issues
 
