@@ -35,8 +35,7 @@ all times including discussion!
 ## Past Events
 
 ### Mon, 5 January 2015, 11:00
-* Claus: Status of Jassa and Jena SPARQL API
-* Plan for the Form Paper
+* Lukas Eipert: Bachelor Status Report incl. Outline
 
 ### Mon, 22 December, 11:00
 * Plätzchen and Tee
