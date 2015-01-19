@@ -22,17 +22,18 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 all times including discussion!
 
 ### Mon, 26 January 2015, 11:00
-* …
+* Lars Eidam: Master Status Report
 
 ### Mon, 19 January 2015, 11:00
-* Lars Eidam: Master Status Report
 * Lukas Eipert: List of Requirements
-
-### Mon, 12 January 2015, 11:00
 * Claus: Status of Jassa and Jena SPARQL API
 * Plan for the Form Paper
 
+
 ## Past Events
+
+### Mon, 12 January 2015, 11:00
+_canceled_
 
 ### Mon, 5 January 2015, 11:00
 * Lukas Eipert: Bachelor Status Report incl. Outline
