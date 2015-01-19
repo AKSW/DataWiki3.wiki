@@ -26,14 +26,12 @@ all times including discussion!
 
 ### Mon, 19 January 2015, 11:00
 * Lukas Eipert: List of Requirements
-* Claus: Status of Jassa and Jena SPARQL API
 * Plan for the Form Paper
-
 
 ## Past Events
 
 ### Mon, 12 January 2015, 11:00
-_canceled_
+* Claus: Status of Jassa and Jena SPARQL API
 
 ### Mon, 5 January 2015, 11:00
 * Lukas Eipert: Bachelor Status Report incl. Outline
