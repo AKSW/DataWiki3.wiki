@@ -12,7 +12,6 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
 * General architectural patterns, maybe related to specific properties of Semantic Web Applications
-* Lukas: Requirements for Graphical SPARQL Builder and Usecases (30 minutes incl. questions and remarks) (Was 15 December)
 
 ### maybe relevant related work
 * Comparison of ALL :-P TripleStores
