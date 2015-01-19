@@ -23,12 +23,14 @@ all times including discussion!
 
 ### Mon, 26 January 2015, 11:00
 * Lars Eidam: Master Status Report
+* Natanael Arndt: Presenting UseCases for DataWiki3
+
+## Past Events
 
 ### Mon, 19 January 2015, 11:00
 * Lukas Eipert: List of Requirements
 * Plan for the Form Paper
 
-## Past Events
 
 ### Mon, 12 January 2015, 11:00
 * Claus: Status of Jassa and Jena SPARQL API
