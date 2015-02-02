@@ -20,19 +20,23 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
+### Mon, 16 February 2015, 11:00
+* Natanael Arndt: Presenting UseCases for DataWiki3, API discussion
+
 ### Mon, 9 February 2015, 11:00
 * Lars Eidam: Master Status Report (Requrements formulation, UseCase diagramms with workflows, widget classification, form process definition)
 * Roy Meisner: Master Status Report (Topic Clarification, Overview and Timeline)
 
+
+## Past Events
+
+
 ### Mon, 2 February 2015, 11:00
 * Lukas Eipert: Short recap of GSB (for guest Johannes Schmidt), GSBL (visual GSB language) specification
 * Clemens: Master Status Report (Topic Clarification, Overview and Timeline)
-* Natanael Arndt: Presenting UseCases for DataWiki3, API discussion
 
 ### Mon, 26 January 2015, 11:00
 * Lars Eidam: Master Status Report (UseCase presentation)
-
-## Past Events
 
 ### Mon, 19 January 2015, 11:00
 * Lukas Eipert: List of Requirements
