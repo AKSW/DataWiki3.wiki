@@ -25,8 +25,8 @@ all times including discussion!
 * Roy Meisner: Master Status Report (Topic Clarification, Overview and Timeline)
 
 ### Mon, 2 February 2015, 11:00
+* Lukas Eipert: Short recap of GSB (for guest Johannes Schmidt), GSBL (visual GSB language) specification
 * Clemens: Master Status Report (Topic Clarification, Overview and Timeline)
-* Lukas Eipert: ???
 * Natanael Arndt: Presenting UseCases for DataWiki3, API discussion
 
 ### Mon, 26 January 2015, 11:00
