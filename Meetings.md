@@ -14,7 +14,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * General architectural patterns, maybe related to specific properties of Semantic Web Applications
 
 ### maybe relevant related work
-* Comparison of ALL :-P TripleStores
+* [Comparison of ALL :-P TripleStores](http://imgur.com/D2EojpT)
 
 ## Upcoming Events
 
