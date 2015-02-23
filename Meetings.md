@@ -20,12 +20,20 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
-### Mon, 23 February 2015, 11:00
-* Jia Xu: Presenting Masters Thesis
-* Lars Eidam: Master Status Report (Requirements formulation, UseCase diagrams with workflows, widget classification, form process definition)
+### Mon, 9 March 2015, 11:00
+* Clemens: Master Status Report (requirements)
+* Lukas: Bachelor Status (nearly final)
+* Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
+
+### Mon, 2 March 2015, 11:00
+* Claus: Jassa status and co
 * Natanael Arndt: Presenting UseCases for DataWiki3, API discussion
 
 ## Past Events
+
+### Mon, 23 February 2015, 11:00
+* Jia Xu: Presenting Masters Thesis
+* Lars Eidam: Master Status Report (questions about widget classification)
 
 ### Mon, 16 February 2015, 11:00
 * Roy Meisner: Master Status Report (Topic Clarification, Overview and Timeline)
