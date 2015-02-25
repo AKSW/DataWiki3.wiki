@@ -22,7 +22,7 @@ all times including discussion!
 
 ### Mon, 9 March 2015, 11:00
 * Clemens: Master Status Report (requirements)
-* Lukas: Bachelor Status (nearly final)
+* Lukas: Bachelor Status (nearly final) - would be happy to talk first, as I have a train to catch at 12.30
 * Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
 
 ### Mon, 2 March 2015, 11:00
