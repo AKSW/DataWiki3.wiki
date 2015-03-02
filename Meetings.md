@@ -12,6 +12,7 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
 * General architectural patterns, maybe related to specific properties of Semantic Web Applications
+* Natanael: Presenting UseCases for DataWiki3
 
 ### maybe relevant related work
 * [Comparison of ALL :-P TripleStores](http://imgur.com/D2EojpT)
@@ -25,11 +26,12 @@ all times including discussion!
 * Lukas: Bachelor Status (nearly final) - would be happy to talk first, as I have a train to catch at 12.30
 * Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
 
+## Past Events
+
+
 ### Mon, 2 March 2015, 11:00
 * Claus: Jassa status and co
-* Natanael Arndt: Presenting UseCases for DataWiki3, API discussion
-
-## Past Events
+* Natanael Arndt: Short API discussion and presenting [Saft](http://safting.github.io).
 
 ### Mon, 23 February 2015, 11:00
 * Jia Xu: Presenting Masters Thesis
