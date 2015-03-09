@@ -21,13 +21,16 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 
 all times including discussion!
 
-### Mon, 9 March 2015, 11:00
+### Mon, 13 April 2015, 11:00
 * Clemens: Master Status Report (requirements)
-* Lukas: Bachelor Status (nearly final) - would be happy to talk first, as I have a train to catch at 12.30
 * Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
 
 ## Past Events
 
+Semester-Break (no meetings from _16 March_ until _6 April_ first meeting after the break is __13 April__)
+
+### Mon, 9 March 2015, 11:00
+* Lukas: Bachelor Status (nearly final) - would be happy to talk first, as I have a train to catch at 12.30
 
 ### Mon, 2 March 2015, 11:00
 * Claus: Jassa status and co
