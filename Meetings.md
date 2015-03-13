@@ -17,8 +17,6 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Identify Core Components, which every (approx. 80%) Semantic Application needs
 * Define some Core API functionality (SPARQL, Linked Data, …)
 * Find out, which lessons have we learned from OntoWiki
-
-### maybe relevant related work
 * [Comparison of ALL :-P TripleStores](http://imgur.com/D2EojpT)
 
 ## Upcoming Events
