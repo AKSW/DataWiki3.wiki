@@ -8,11 +8,15 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 * Calendar: https://www.google.com/calendar/ical/fhrk5m21hjiub3s21mtcajmb8o%40group.calendar.google.com/public/basic.ics
 * Mailinglist: http://lists.informatik.uni-leipzig.de/mailman/listinfo/dw3i
 
-## Open Topics
+## Open Topics and Issues
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
 * General architectural patterns, maybe related to specific properties of Semantic Web Applications
 * Natanael: Presenting UseCases for DataWiki3
+* Define Class of Applications we want to tackle
+* Identify Core Components, which every (approx. 80%) Semantic Application needs
+* Define some Core API functionality (SPARQL, Linked Data, …)
+* Find out, which lessons have we learned from OntoWiki
 
 ### maybe relevant related work
 * [Comparison of ALL :-P TripleStores](http://imgur.com/D2EojpT)
