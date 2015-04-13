@@ -26,6 +26,7 @@ all times including discussion!
 ### Mon, 20 April 2015, 11:00
 
 * Svende Landwehrkamp: Bachelor Presentation: „Simulation als Entscheidungsunterstützungsmethode im E-Commerce“
+* Topic assignment for Seminar “Anwendung Semantischer Technologien”
 * Clemens: Master Status Report (requirements)
 * Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
 
