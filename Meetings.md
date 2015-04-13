@@ -27,9 +27,11 @@ all times including discussion!
 
 * Svende Landwehrkamp: Bachelor Presentation: „Simulation als Entscheidungsunterstützungsmethode im E-Commerce“
 * Clemens: Master Status Report (requirements)
+* Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
 
 ### Mon, 13 April 2015, 11:00
-* Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification)
+* Introduction for the new semester
+    * Organizing new topics and new structure
 
 ## Past Events
 
