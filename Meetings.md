@@ -30,11 +30,11 @@ all times including discussion!
 * 1st slot 4–5 Seminar Topic Presentation of the Students (each 10 minutes, AST/Software Management)
 
 ### Mon, 27 April 2015, 11:15
+* Svende Landwehrkamp: Bachelor Presentation: „Simulation als Entscheidungsunterstützungsmethode im E-Commerce“
 
 ### Mon, 20 April 2015, 11:15
 
 * Topic assignment for Seminar “Anwendung Semantischer Technologien”
-* Svende Landwehrkamp: Bachelor Presentation: „Simulation als Entscheidungsunterstützungsmethode im E-Commerce“
 * Clemens: Master Status Report (requirements)
 * (Lars Eidam: Master Status Report (UseCase diagrams with workflows, Requirements formulation, form process definition, widget classification))
 
