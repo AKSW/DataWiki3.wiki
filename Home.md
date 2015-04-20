@@ -1,6 +1,6 @@
 This is the Wiki for the Data Wiki 3 Initiative Seminar Group. It consists of bachelor and master students, as well as student workers and research assistants. The aim of this group is on the one hand to promote the development of a new Data Wiki infrastructure, e.g. by examining use cases and solutions for various problems in this field. It started as _DW3I_ (Data Wiki 3 Initiative) is a joint activity of JavaScript and OntoWiki enthusiasts from [AKSW](http://aksw.org) as well as Bachelor and Master students from [BIS/ULEI](http://bis.uni-leipzig.de) with the goal of an architecture and implementation of version 3 of the DataWiki as well as a new application framework beneath.
 
-For **BA/MA Students**, DW3I is part of their [BA/MA Seminar](http://bis.informatik.uni-leipzig.de/de/Lehre/1314/) so they are able to get signatures for it here. The Seminar is as well hosting the **AST** and **Software Management** seminars.
+For **BA/MA Students**, DW3I is part of their [BA/MA Seminar](http://bis.informatik.uni-leipzig.de/de/Lehre/1314/) so they are able to get signatures for it here. This Seminar is as well hosting the **Seminar Anwendung Semantischer Technilogien** (AST) which can be visited as part of the module Software Management or as _Seminar Modul_.
 
 # Agenda
 
