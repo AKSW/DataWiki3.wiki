@@ -40,11 +40,12 @@ all times including discussion!
 
 ## Past Events
 
-Semester-Break (no meetings from _16 March_ until _6 April_ first meeting after the break is __13 April__)
-
 ### Mon, 13 April 2015, 11:00
 * Introduction for the new semester
     * Organizing new topics and new structure
+
+
+Semester-Break (no meetings from _16 March_ until _6 April_ first meeting after the break is __13 April__)
 
 ### Mon, 9 March 2015, 11:00
 * Lukas: Bachelor Status (nearly final) - would be happy to talk first, as I have a train to catch at 12.30
