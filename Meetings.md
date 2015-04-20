@@ -1,15 +1,3 @@
-
-## Open Topics and Issues
-* Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
-* Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
-* General architectural patterns, maybe related to specific properties of Semantic Web Applications
-* Natanael: Presenting UseCases for DataWiki3
-* Define Class of Applications we want to tackle
-* Identify Core Components, which every (approx. 80%) Semantic Application needs
-* Define some Core API functionality (SPARQL, Linked Data, …)
-* Find out, which lessons have we learned from OntoWiki
-* [Comparison of ALL :-P TripleStores](http://imgur.com/D2EojpT)
-
 ## Upcoming Events
 
 all times including discussion!
@@ -153,21 +141,3 @@ canceled
 ### Mon, 19 May, 10:00 - P702
 * Andy Wermke: Operational Transformation (MA beginning talk)
 * Tim Ermilov: [Powder](https://github.com/yamalight/generator-powder) (Tool talk)
-
-## Interest Group Members
-
-Henri Knochenhauer (Werksstudent Eccenca) <henri.knochenhauer@eccenca.com>,
-Kay Girmann (DA Student CS) <mam04cgy@studserv.uni-leipzig.de>,
-Natanael Arndt <arndt@informatik.uni-leipzig.de>,
-Andy Wermke (MA Student ST) <a.wermke@gmail.com>,
-Alrik Hausdorf (BA Student ST) <admin@morulia.de>,
-Lars Eidam (MA Student MM) <mam07bhr@studserv.uni-leipzig.de>,
-Lukas Eipert (BA Student AN) <lukas.eipert@studserv.uni-leipzig.de>,
-Clemens Hoffmann (MA Student ST) <cannelony@googlemail.com>,
-Andreas Nareike (ERM owner) <nareike@informatik.uni-leipzig.de>,
-Claus Stadler (facete owner) <cstadler@informatik.uni-leipzig.de>,
-Patrick Westphal <patrick.westphal@informatik.uni-leipzig.de>,
-Timofey Ermilov <ermilov@informatik.uni-leipzig.de>,
-Michael Martin <martin@informatik.uni-leipzig.de>,
-Romy Elze (BI teaching responsible) <elze@informatik.uni-leipzig.de>,
-Sebastian Tramp (OntoWiki owner) <tramp@informatik.uni-leipzig.de>,
