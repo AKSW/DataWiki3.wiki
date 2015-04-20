@@ -24,10 +24,10 @@ For BA/MA Students, DW3I is part of their [BA/MA Seminar](http://bis.informatik.
 all times including discussion!
 
 ### Mon, 11 May 2015, 11:15
-* 2nd slot 4–5 Seminar Topic Presentation of the Students (each 10 minutes)
+* 2nd slot 4–5 Seminar Topic Presentation of the Students (each 10 minutes, AST/Software Management)
 
 ### Mon, 4 May 2015, 11:15
-* 1st slot 4–5 Seminar Topic Presentation of the Students (each 10 minutes)
+* 1st slot 4–5 Seminar Topic Presentation of the Students (each 10 minutes, AST/Software Management)
 
 ### Mon, 27 April 2015, 11:15
 
