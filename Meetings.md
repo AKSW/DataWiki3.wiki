@@ -1,11 +1,4 @@
 
-
-## Infrastructure
-
-* Wiki page: https://github.com/AKSW/DataWiki3/wiki
-* Calendar: https://www.google.com/calendar/ical/fhrk5m21hjiub3s21mtcajmb8o%40group.calendar.google.com/public/basic.ics
-* Mailinglist: http://lists.informatik.uni-leipzig.de/mailman/listinfo/dw3i
-
 ## Open Topics and Issues
 * Lars Eidam: [RDF-Forms](http://www.markbaker.ca/2003/05/RDF-Forms/) and similar approaches
 * Andy Wermke: [Resource SubscrIption and Notification sErvice](https://github.com/rsine/rsine)
