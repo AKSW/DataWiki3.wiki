@@ -24,7 +24,7 @@ Everybody is invited to edit this page and add new thoughts, requirements and ar
 
 # Interest Group Members
 
-Henri Knochenhauer (Werksstudent Eccenca) <henri.knochenhauer@eccenca.com>,
+Henri Knochenhauer (eccenca GmbH) <henri.knochenhauer@eccenca.com>,
 Kay Girmann (DA Student CS) <mam04cgy@studserv.uni-leipzig.de>,
 Natanael Arndt <arndt@informatik.uni-leipzig.de>,
 Andy Wermke (MA Student ST) <a.wermke@gmail.com>,
