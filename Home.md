@@ -11,7 +11,7 @@ The seminar is held nearly continuously (with small breaks) at Leipzig Universit
 # Infrastructure
 
 * Wiki page: https://github.com/AKSW/DataWiki3/wiki
-* Calendar: https://www.google.com/calendar/ical/fhrk5m21hjiub3s21mtcajmb8o%40group.calendar.google.com/public/basic.ics
+* Calendar: is now managed in the OLAT group of BAMA Seminar, the old Google-Calendar is archived in the repository: https://github.com/AKSW/DataWiki3/blob/master/DataWiki%203%20-%20Initiative_fhrk5m21hjiub3s21mtcajmb8o%40group.calendar.google.com.ics
 * Mailinglist: http://lists.informatik.uni-leipzig.de/mailman/listinfo/dw3i
 
 
